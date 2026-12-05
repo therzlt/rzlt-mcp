@@ -1,7 +1,7 @@
 {
   "name": "rzlt",
-  "version": "1.3.1",
-  "description": "Ask RZLT, an AI-native growth agency: services, case studies, free AI-readiness check, contact.",
+  "version": "1.4.0",
+  "description": "Ask RZLT, an AI-native growth agency: services, case studies, AI and agent site checks, contact.",
   "mcpServers": {
     "rzlt": {
       "httpUrl": "https://mcp.rzlt.io/mcp"
