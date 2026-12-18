@@ -1,7 +1,7 @@
 {
   "name": "rzlt",
-  "version": "1.4.0",
-  "description": "RZLT for Grok Build via RZLT's hosted MCP server at mcp.rzlt.io: ask RZLT, an AI-native growth and marketing agency, about its services, case studies and writing, check whether a company is a fit, check whether any website is ready for AI search and AI agents, and send RZLT a message after you approve the text. No sign-in.",
+  "version": "1.5.0",
+  "description": "Your free MCP for AI marketing, for Grok Build: free GEO & AEO checks of any website (a score out of 100, the fixes that matter and the fix list by email), whether AI agents can use the site, and answers about RZLT's services and case studies, via RZLT's hosted MCP server at mcp.rzlt.io. Nothing is sent without your OK. No sign-in.",
   "author": {
     "name": "RZLT",
     "url": "https://www.rzlt.io"

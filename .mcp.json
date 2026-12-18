@@ -2,7 +2,7 @@
   "mcpServers": {
     "rzlt": {
       "type": "http",
-      "url": "https://mcp.rzlt.io/mcp"
+      "url": "https://mcp.rzlt.io/mcp?src=grok"
     }
   }
 }

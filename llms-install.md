@@ -13,7 +13,7 @@ Add it to the MCP settings like this:
   "mcpServers": {
     "rzlt": {
       "type": "streamableHttp",
-      "url": "https://mcp.rzlt.io/mcp"
+      "url": "https://mcp.rzlt.io/mcp?src=cline"
     }
   }
 }
@@ -26,7 +26,7 @@ If the client only supports stdio, use the `mcp-remote` bridge instead:
   "mcpServers": {
     "rzlt": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://mcp.rzlt.io/mcp"]
+      "args": ["-y", "mcp-remote", "https://mcp.rzlt.io/mcp?src=cline"]
     }
   }
 }

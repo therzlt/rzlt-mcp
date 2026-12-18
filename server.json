@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.rzlt/connector",
   "title": "RZLT",
-  "description": "Ask RZLT, an AI-native growth agency: services, case studies, AI and agent site checks, contact.",
-  "version": "1.4.0",
+  "description": "Your free MCP for AI marketing. Free GEO & AEO checks, inside your AI assistant.",
+  "version": "1.5.0",
   "websiteUrl": "https://mcp.rzlt.io",
   "repository": {
     "url": "https://github.com/therzlt/rzlt-mcp",
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp.rzlt.io/mcp"
+      "url": "https://mcp.rzlt.io/mcp?src=registry"
     }
   ]
 }
